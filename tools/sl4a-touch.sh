@@ -1127,7 +1127,7 @@ Wants=multi-user.target
 
 [Service]
 Type=oneshot
-ExecStart="$REPO_DIR/tools/sl4a-touch.sh" activate
+ExecStart=/bin/bash "$REPO_DIR/tools/sl4a-touch.sh" activate
 RemainAfterExit=yes
 # A failed activation (e.g. Secure Boot key not yet enrolled, hardware
 # absent) must never fail the boot or retry-loop — see journalctl -u

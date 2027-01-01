@@ -700,7 +700,6 @@ int amd_spi_probe_common(struct device *dev, struct spi_controller *host)
 
 	return 0;
 }
-EXPORT_SYMBOL_GPL(amd_spi_probe_common);
 
 static int amd_spi_probe(struct platform_device *pdev)
 {
